@@ -4,11 +4,12 @@
 Drittes Weekly dev meeting
 Clemens Möllenhoff, Ann-Marie Krey, Narek Martirosyan, Georg
 
+#### Georg Content 
 1. Troubleshooting
 2. Vorstellung MVU+Bloc Testprojekt
+Georg macht PR mit Basisprojekt auf feature branch
+die anderen schauen sich das an
 3. App-Architektur bzw Use Cases 
-
-#### Georg Content 
 
 #### Git-Intro
 - create upstream- https://github.com/nvbn/thefuck
