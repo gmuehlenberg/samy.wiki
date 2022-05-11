@@ -1,0 +1,1 @@
+[Hier geht's zum PiratenPad](https://cryptpad.piratenpartei.de/code/#/2/code/edit/3qZCs6zRQfkGQHft-LJXlN4b/)
