@@ -30,5 +30,12 @@ die anderen schauen sich das an
 - MultiBlocProvider Widget in build()
 
  
-
- 
+### 8. Treffen mit Georg, 01.06.2022
+Anni und Clemens sind da, Narek ist unterwegs.
+- Georg hat angefangen ein SAMY Backend zu implementieren
+- IETF haut Standards raus für Programmieren, API 
+- Monaden: Funktion, die um ein Objekt rumgelegt wird (vorhanden oder nicht vorhanden) in Dart: Option
+- bei Eingabe beim SignUp ist nicht klar, müssen nicht unbedingt Daten eingegeben werden, daher legen wir um den User ein Option (wie in Java optional)
+  - wenn Variable leer bleibt Option drumlegen
+- Zugriff auf Daten über getOrElse
+- bis zum nächsten Mal: Error fixen, Georg: erstellt einen Zeitplan für die nächsten 2-3 Wochen, Backend
