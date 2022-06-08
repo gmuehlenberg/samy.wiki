@@ -39,3 +39,38 @@ Anni und Clemens sind da, Narek ist unterwegs.
   - wenn Variable leer bleibt Option drumlegen
 - Zugriff auf Daten über getOrElse
 - bis zum nächsten Mal: Error fixen, Georg: erstellt einen Zeitplan für die nächsten 2-3 Wochen, Backend
+
+### 9. Treffen mit Georg 08.06.2022
+
+#### Narek und Clemens haben vormittags gebastelt und zeigen die Ergebnisse
+- Gibt jetzt nen Offers-BLOC
+- Die offers_view zeigt dem Nutzer alle Angebote an, die andere Nutzer eingestellt haben
+ - Spezialitäten dabei
+    - offerComponent()
+    - ListView.Builder
+
+#### Georg hat SAMY Backend gebaut und zeigt es uns (NodeJS):
+  - Georg hat das auf Google Cloud deployed
+    - Anmeldung mit Google Konto
+  - Google Cloud Run: Serverless Ausführungsumgebung für Node.JS und weitere Systeme  
+  - Create Service: Repository verlinken via GitHub oder Projektordner (NodeJS) direkt hochladen; Instanzen festlegen (0, wenn Maschine nicht dauerhaft laufen soll (führt dann aber zu einem mehrsekündigen Cold-Start bei der ersten Anfrage seit langer Zeit), 1-3 ist ein guter Standardwert)
+  - ReadMe lesen!
+  - JS-Code: 
+    - Express-Anwendung
+    - ICE In-Memory-DB
+    - UUID wird beim Inserten neuer User von JS-Code automatisch generiert
+    - JS-Code validiert Eingaben bevor sie in die DB geschrieben werden
+      - Smart ist, an dieser Stelle ein Validierungs-Framework zu verwenden (müssen wir nicht machen, aber allgemein gut zu wissen). Die Validierung ("Validation & Sanitization") umfasst semantisch Überprüfung (z.B. Nachname > 3 Buchstaben, aber weniger als 20, etc.) und sicherheitsrelevante (um z.B. SQL-Injections zu verhindern)
+      - Thema SQL-Injection vermeiden: Best Practice ist es, die Querys, die die NodeJS-Anwendung auf der DB ausführt, erstmal mit Platzhalter zu versehen und den Input, der aus dem Web kommt(=das, was auf der DB abgefragt werden soll, wie Usernames etc.) erstmal durch eine SQL-Library laufen zu lassen, die das dann überprüft und danach die überprüften Inputs in die Platzhalter setzt und die Query ausführt.
+    - SAMY App muss die ID speichern
+    - Code liegt in Georg's GitHub-Repo
+  - Usage
+    - Curlen (GET/POST) der API an den passenden Endpoint mit Token im Header (-H)
+    - ohne Token kommt immer 401 unauthorized
+ 
+#### ToDos  
+  - Backend an Flutter-App "anbauen" --> HTTP Client bauen
+    - Das hier benutzen: https://pub.dev/packages/rest_client
+  - Georg: Zeitplan ausarbeiten für die nächsten drei Wochen
+  - Überlegen, welche weiteren Endpunkte benötigt werden (Adden, Deleten, Suchen von Offers, welche weiteren?)
+  - Weiter an der App basteln
